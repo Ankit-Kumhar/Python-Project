@@ -103,7 +103,7 @@ The Manage Items tab contains the following fields:
 ## 📂 Project Structure
 
 ```text
-Campus-Lost-and-Found/
+Lost-Item-Found/
 │
 ├── Lost_Item_found.py    # Main application file
 ├── lost_found.db         # SQLite database (created automatically)
