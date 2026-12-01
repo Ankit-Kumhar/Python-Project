@@ -100,18 +100,6 @@ The Manage Items tab contains the following fields:
 
 ---
 
-## 📂 Project Structure
-
-```text
-Lost-Item-Found/
-│
-├── Lost_Item_found.py    # Main application file
-├── lost_found.db         # SQLite database (created automatically)
-└── README.md             # Project documentation
-```
-
----
-
 ## 🚀 How to Run the Project
 
 ### 1. Clone the Repository
@@ -120,15 +108,7 @@ Lost-Item-Found/
 git clone https://github.com/Ankit-Kumhar/Python-Project.git
 ```
 
-### 2. Navigate to the Project Directory
-
-**Windows PowerShell:**
-
-```powershell
-cd Lost_Item_Found
-```
-
-### 3. Run the Application
+### 2. Run the Application
 
 **Windows PowerShell:**
 
