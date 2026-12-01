@@ -117,7 +117,7 @@ Lost-Item-Found/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Campus-Lost-and-Found.git
+git clone https://github.com/Ankit-Kumhar/Python-Project.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -125,7 +125,7 @@ git clone https://github.com/your-username/Campus-Lost-and-Found.git
 **Windows PowerShell:**
 
 ```powershell
-cd Campus-Lost-and-Found
+cd Lost_Item_Found
 ```
 
 ### 3. Run the Application
